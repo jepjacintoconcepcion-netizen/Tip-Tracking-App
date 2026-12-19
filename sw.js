@@ -1,10 +1,8 @@
-const CACHE_NAME = 'tiptrack-pro-v3';
+const CACHE_NAME = 'tiptrack-pro-v4';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
-  './manifest.json',
-  './icon-192.png',
-  './icon-512.png'
+  './manifest.json'
 ];
 
 self.addEventListener('install', (event) => {
