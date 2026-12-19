@@ -2,11 +2,9 @@
 "name": "TipTrack Pro",
 "short_name": "TipTrack Pro",
 "description": "Hospitality Tip Pool & Distribution Tracker",
-"id": "/Tip-Tracking-App/",
-"start_url": "/Tip-Tracking-App/",
-"scope": "/Tip-Tracking-App/",
+"start_url": "./",
+"scope": "./",
 "display": "standalone",
-"display_override": ["standalone", "minimal-ui"],
 "orientation": "portrait",
 "background_color": "#0f172a",
 "theme_color": "#0f172a",
@@ -21,7 +19,7 @@
 "src": "./icon-512.png",
 "sizes": "512x512",
 "type": "image/png",
-"purpose": "maskable"
+"purpose": "any"
 }
 ]
 }
